@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Daten und Output
+Aufnahmen/
+*.r3d
+*.mov
+*.mp4
+Ergebnisse*.xlsx
+flow_plots/
+
+# Konfiguration mit projektspezifischen Pfaden
+bbox_config.json
+Take-Log.xlsx
+
+# pyiqa Modell-Cache
+pyiqa_models/
+.cache/

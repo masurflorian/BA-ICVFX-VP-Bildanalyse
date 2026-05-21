@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "ICVFX Bildanalyse-Skript zur Bachelorarbeit Florian Masur"
+message: "Bei Verwendung dieses Skripts in wissenschaftlichen Arbeiten bitte wie folgt zitieren."
+type: software
+authors:
+  - family-names: Masur
+    given-names: Florian
+    email: gond.wana.one@gmail.com
+    affiliation: "Hochschule Mittweida"
+date-released: 2026-05-24
+license: MIT
+repository-code: "https://github.com/masurflorian/BA-ICVFX-VP-Bildanalyse"
+abstract: >
+  Auswertungs-Pipeline zur Bachelorarbeit „Einfluss ausgewählter technischer und
+  szenischer Parameter auf die visuelle Qualität von In-Camera VFX Aufnahmen in
+  kompakten Virtual-Production-Studios". Berechnet objektive Bildqualitäts- und
+  Bildanalyse-Metriken (BRISQUE, NIQE, MUSIQ, CLIP-IQA, Laplacian-Schärfe,
+  FFT-Moiré, Optical Flow) für ICVFX-Aufnahmen und schreibt Ergebnisse als
+  Excel-Tabelle.
+keywords:
+  - Virtual Production
+  - In-Camera VFX
+  - ICVFX
+  - Image Quality Assessment
+  - IQA
+  - LED Wall
+  - Optical Flow
+  - Bachelorarbeit

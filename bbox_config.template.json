@@ -1,0 +1,63 @@
+{
+  "_README": "Bbox-Konfiguration fuer Pfad B (regionale Schaerfe-Messung). Format: '<BboxID>': {'motiv': [x, y, w, h], 'wall': [x, y, w, h]}. Koordinaten in Pixeln, Origin top-left (OpenCV-Konvention). BboxID muss mit der BboxID-Spalte im Take-Log uebereinstimmen. Werte werden am Drehtag aus dem ersten Frame der jeweiligen Setup-Aufnahme bestimmt (Vision-LLM + Edge-Density + Color-Cluster) und mit Overlay verifiziert. Dynamische Takes (B1-B4) brauchen keinen Eintrag - sie nutzen globale Optical-Flow-Metriken.",
+  "S1": {
+    "_kommentar": "Baseline 50mm Standard-Konfig - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S2": {
+    "_kommentar": "Blende f/11 nah - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S3": {
+    "_kommentar": "Blende f/2.8 nah Mid-Frame - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S4": {
+    "_kommentar": "Blende f/2.8 nah - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S5": {
+    "_kommentar": "Aufloesung HD nah - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S6": {
+    "_kommentar": "Aufloesung 6K nah - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S7": {
+    "_kommentar": "Aufloesung HD weit - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S8": {
+    "_kommentar": "Aufloesung 6K weit - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S9": {
+    "_kommentar": "Blende f/2.8 weit - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S10": {
+    "_kommentar": "Blende f/11 weit - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S11": {
+    "_kommentar": "Brennweite 35mm Weit - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  },
+  "S12": {
+    "_kommentar": "Brennweite 85mm Tele - Werte am Drehtag eintragen",
+    "motiv": [0, 0, 0, 0],
+    "wall":  [0, 0, 0, 0]
+  }
+}
